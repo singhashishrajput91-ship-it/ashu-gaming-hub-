@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080816">
+<title>Ashu Gaming Hub | Vapi</title>
+<style>
+:root{--bg:#080816;--panel:#111126;--cyan:#20e7ff;--pink:#ff36c7;--muted:#a9abc7;--white:#f7f7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080816eF;border-bottom:1px solid #242443;backdrop-filter:blur(12px)}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1px;font-size:1.05rem}.brand span{color:var(--cyan);text-shadow:0 0 14px #20e7ff88}
+.links{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--cyan)}
+.hero{padding:78px 0 62px;background:radial-gradient(ellipse at 75% 15%,#4d1c7c55,transparent 38%),radial-gradient(ellipse at 15% 55%,#006d8050,transparent 38%)}
+.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.6rem,8vw,5.7rem);line-height:.98;margin:15px 0;text-transform:uppercase;letter-spacing:-2px}
+h1 .glow{color:var(--cyan);text-shadow:0 0 12px #20e7ff99,0 0 34px #20e7ff55}
+.lead{max-width:600px;color:var(--muted);font-size:1.08rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 21px;border-radius:9px;font-weight:800;border:1px solid var(--cyan);background:var(--cyan);color:#061018;box-shadow:0 0 22px #20e7ff33}.btn.alt{background:transparent;color:var(--white);border-color:#555579;box-shadow:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px}.stat,.card{background:linear-gradient(145deg,#17172f,#0e0e20);border:1px solid #29294c;border-radius:16px;padding:19px}.stat strong{display:block;color:var(--cyan);font-size:1.8rem}.stat small{color:var(--muted)}
+section{padding:66px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:clamp(1.8rem,5vw,2.7rem);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card h3{margin:8px 0 4px}.card p{color:var(--muted);margin:5px 0}.tag{display:inline-block;border:1px solid #31515e;color:var(--cyan);border-radius:99px;padding:4px 10px;font-size:.75rem;font-weight:700}
+.price{font-size:2rem;font-weight:900;color:var(--cyan);margin:12px 0 0}.price small{font-size:.85rem;color:var(--muted);font-weight:500}
+.setup{border-color:#3b2860;background:linear-gradient(145deg,#1b1530,#101020)}.setup .number{font-size:2.2rem;color:var(--pink);font-weight:900}
+.price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.price-card{background:var(--panel);border:1px solid #303052;border-radius:16px;padding:22px}.price-card.featured{border-color:var(--pink);box-shadow:0 0 25px #ff36c722}.price-card h3{margin:0}.price-card .amount{font-size:2.2rem;color:var(--cyan);font-weight:900;margin:8px 0}.price-card ul{padding-left:19px;color:var(--muted);margin-bottom:0}
+.note{font-size:.82rem;color:var(--muted);text-align:center;margin-top:18px}
+.banner{border:1px solid #35355c;border-radius:20px;padding:30px;background:radial-gradient(circle at 90% 20%,#59226b66,transparent 35%),#111126;text-align:center}
+footer{border-top:1px solid #252545;padding:25px 0;color:var(--muted);text-align:center;font-size:.9rem}
+@media(max-width:760px){.links{gap:12px;font-size:.8rem}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.price-grid{grid-template-columns:1fr}.hero{padding-top:58px}}
+@media(max-width:430px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.links{width:100%;justify-content:space-between}.stat{padding:14px}.stat strong{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">ASHU <span>GAMING HUB</span></a>
+<div class="links"><a href="#setup">Setup</a><a href="#rates">Rates</a><a href="#visit">Visit</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Gaming zone • Vapi</div>
+<h1>Play beyond<br><span class="glow">limits.</span></h1>
+<p class="lead">Level up your gaming experience at Ashu Gaming Hub. Enjoy PC gaming and console action in a neon-powered gaming zone.</p>
+<div class="actions"><a class="btn" href="#rates">View game rates</a><a class="btn alt" href="#setup">Explore setup</a></div>
+<div class="stats">
+<div class="stat"><strong>03</strong><small>Gaming PCs</small></div><div class="stat"><strong>01</strong><small>PlayStation 5</small></div><div class="stat"><strong>3D</strong><small>Gaming vibe</small></div><div class="stat"><strong>VAPI</strong><small>Station Road</small></div>
+</div>
+</div></section>
+<section id="setup"><div class="wrap">
+<div class="section-head"><h2>Choose your battlefield</h2><p>Four gaming stations. One gaming destination.</p></div>
+<div class="grid">
+<article class="card setup"><span class="tag">PC STATION 01</span><div class="number">01</div><h3>Gaming PC</h3><p>Jump into your favourite PC games with a dedicated gaming station.</p></article>
+<article class="card setup"><span class="tag">PC STATION 02</span><div class="number">02</div><h3>Gaming PC</h3><p>Bring a friend, team up and enjoy your gaming session.</p></article>
+<article class="card setup"><span class="tag">PC STATION 03</span><div class="number">03</div><h3>Gaming PC</h3><p>Another seat is ready for your next challenge.</p></article>
+<article class="card setup" style="grid-column:1/-1"><span class="tag">CONSOLE ZONE</span><div class="number">PS5</div><h3>PlayStation 5</h3><p>Enjoy console gaming with friends and experience the action on PS5.</p></article>
+</div>
+</div></section>
+<section id="rates"><div class="wrap">
+<div class="section-head"><h2>Gaming rates</h2><p>Simple hourly pricing to get you started.</p></div>
+<div class="price-grid">
+<article class="price-card"><span class="tag">PC GAMING</span><h3>Gaming PC</h3><div class="amount">₹60 <small>/ hour</small></div><ul><li>Choose any available PC station</li><li>Pay by the hour</li></ul></article>
+<article class="price-card featured"><span class="tag">CONSOLE GAMING</span><h3>PlayStation 5</h3><div class="amount">₹100 <small>/ hour</small></div><ul><li>PS5 gaming session</li><li>Great for friendly matches</li></ul></article>
+<article class="price-card"><span class="tag">PC VALUE PACK</span><h3>3-hour PC pack</h3><div class="amount">₹150 <small>/ 3 hours</small></div><ul><li>Save compared with hourly play</li><li>For one PC station</li></ul></article>
+<article class="price-card"><span class="tag">PS5 VALUE PACK</span><h3>3-hour PS5 pack</h3><div class="amount">₹250 <small>/ 3 hours</small></div><ul><li>Extended console session</li><li>For one PS5 station</li></ul></article>
+</div>
+<p class="note">These are suggested starting rates, not confirmed shop prices. You can edit them before publishing. Game availability and session rules may vary.</p>
+</div></section>
+<section id="visit"><div class="wrap"><div class="banner">
+<div class="eyebrow">Your next match starts here</div><h2>Ready to play?</h2><p style="color:var(--muted)">Visit Ashu Gaming Hub, Vapi Station Road.</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Vapi+Station+Road+Vapi+Gujarat" target="_blank" rel="noopener">Find Vapi Station Road</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Ashu Gaming Hub • Vapi. All rights reserved.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
